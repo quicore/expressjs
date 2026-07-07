@@ -1,0 +1,20 @@
+{
+  "env": {
+    "cjs": {
+      "presets": [
+        ["@babel/preset-env", {
+          "targets": { "node": "20" },
+          "modules": "commonjs"
+        }]
+      ]
+    },
+    "esm": {
+      "presets": [
+        ["@babel/preset-env", {
+          "targets": { "node": "20" },
+          "modules": false
+        }]
+      ]
+    }
+  }
+}
